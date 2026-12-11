@@ -1,0 +1,15 @@
+,kelompok,n,Laju gagal bayar,% ditandai,Recall,FPR,Precision,catatan
+SEX,laki-laki,2402,0.234,0.258,0.549,0.169,0.498,
+SEX,perempuan,3598,0.213,0.231,0.548,0.145,0.505,
+Usia,<= 25,767,0.256,0.309,0.622,0.201,0.515,
+Usia,26-35,2492,0.197,0.213,0.518,0.139,0.477,
+Usia,36-45,1775,0.224,0.234,0.539,0.146,0.516,
+Usia,> 45,966,0.253,0.275,0.566,0.177,0.519,
+MARRIAGE,kode 0,7,0.0,0.0,,0.0,,n < 100: tidak stabil
+MARRIAGE,lainnya,68,0.176,0.235,0.417,0.196,0.312,n < 100: tidak stabil
+MARRIAGE,lajang,3158,0.205,0.236,0.556,0.153,0.483,
+MARRIAGE,menikah,2767,0.241,0.249,0.543,0.155,0.527,
+EDUCATION,SMA,1014,0.257,0.274,0.544,0.181,0.511,
+EDUCATION,lainnya,82,0.061,0.073,0.2,0.065,0.167,n < 100: tidak stabil
+EDUCATION,pascasarjana,2130,0.19,0.201,0.519,0.126,0.491,
+EDUCATION,universitas,2774,0.236,0.266,0.572,0.171,0.508,

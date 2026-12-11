@@ -1,0 +1,106 @@
+{
+  "seed": 42,
+  "protokol": "StratifiedKFold(5, shuffle=True, random_state=42); tuning PR-AUC; ambang = F1 maksimum OOF",
+  "model": {
+    "Decision Tree": {
+      "hiperparameter": {
+        "model__max_depth": null,
+        "model__min_samples_leaf": 200
+      },
+      "ambang": 0.29,
+      "cv": {
+        "PR-AUC": 0.5309,
+        "ROC-AUC": 0.7689,
+        "F1": 0.5351,
+        "Precision": 0.5211,
+        "Recall": 0.5504,
+        "F1 @0.5": 0.4707,
+        "Error rate @0.5": 0.1809
+      }
+    },
+    "Naive Bayes": {
+      "hiperparameter": {
+        "praproses__kolom__uang__log__aktif": true,
+        "model__var_smoothing": 0.001
+      },
+      "ambang": 0.22,
+      "cv": {
+        "PR-AUC": 0.4888,
+        "ROC-AUC": 0.7502,
+        "F1": 0.4978,
+        "Precision": 0.4359,
+        "Recall": 0.5809,
+        "F1 @0.5": 0.4917,
+        "Error rate @0.5": 0.2296
+      }
+    },
+    "kNN": {
+      "hiperparameter": {
+        "praproses__kolom__uang__log__aktif": true,
+        "model__n_neighbors": 101,
+        "model__weights": "distance"
+      },
+      "ambang": 0.26,
+      "cv": {
+        "PR-AUC": 0.5224,
+        "ROC-AUC": 0.7686,
+        "F1": 0.5371,
+        "Precision": 0.5132,
+        "Recall": 0.5638,
+        "F1 @0.5": 0.4013,
+        "Error rate @0.5": 0.1922
+      }
+    },
+    "Logistic Regression": {
+      "hiperparameter": {
+        "praproses__kolom__uang__log__aktif": true,
+        "model__C": 10
+      },
+      "ambang": 0.26,
+      "cv": {
+        "PR-AUC": 0.5082,
+        "ROC-AUC": 0.7495,
+        "F1": 0.5274,
+        "Precision": 0.4851,
+        "Recall": 0.5784,
+        "F1 @0.5": 0.3664,
+        "Error rate @0.5": 0.1927
+      }
+    }
+  },
+  "pembanding": {
+    "Dummy (mayoritas)": {
+      "cv": {
+        "PR-AUC": 0.2212,
+        "ROC-AUC": 0.5,
+        "F1": 0.0,
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1 @0.5": 0.0,
+        "Error rate @0.5": 0.2212
+      }
+    },
+    "Aturan PAY_1 >= 1": {
+      "cv": {
+        "PR-AUC": 0.3688,
+        "ROC-AUC": 0.6879,
+        "F1": 0.5126,
+        "Precision": 0.5041,
+        "Recall": 0.5216,
+        "F1 @0.5": 0.5126,
+        "Error rate @0.5": 0.2194
+      }
+    },
+    "Aturan PAY_1 >= 2": {
+      "cv": {
+        "PR-AUC": 0.3771,
+        "ROC-AUC": 0.6435,
+        "F1": 0.4453,
+        "Precision": 0.697,
+        "Recall": 0.3274,
+        "F1 @0.5": 0.4453,
+        "Error rate @0.5": 0.1803
+      }
+    }
+  }
+}

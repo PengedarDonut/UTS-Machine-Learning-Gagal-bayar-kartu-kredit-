@@ -1,0 +1,4 @@
+Aturan,Accuracy,Error rate,Precision,Recall,F1
+Dummy: selalu 'tidak gagal bayar',0.779,0.221,0.0,0.0,0.0
+Aturan: PAY_1 >= 1 (telat >= 1 bulan),0.781,0.219,0.504,0.522,0.513
+Aturan: PAY_1 >= 2 (telat >= 2 bulan),0.82,0.18,0.697,0.327,0.445

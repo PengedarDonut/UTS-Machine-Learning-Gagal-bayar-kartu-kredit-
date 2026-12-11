@@ -1,0 +1,5 @@
+,Nama di paper,Error rate paper (validasi),"Error rate kami (uji, ambang 0,5)",Selisih (kami - paper),Peringkat paper,Peringkat kami
+Decision Tree,Classification trees,0.17,0.184,0.014,2,1
+Naive Bayes,Naive Bayesian,0.21,0.227,0.017,4,4
+kNN,K-nearest neighbor,0.16,0.193,0.033,1,2
+Logistic Regression,Logistic regression,0.18,0.195,0.015,3,3

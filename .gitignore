@@ -1,0 +1,7 @@
+# Data besar tidak di-commit (aturan dosen); diunduh lewat src/utils_data.py
+data/*.xls
+data/*.zip
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/

@@ -1,0 +1,11 @@
+{
+  "sha256_id_uji": "d7d87d22b82e90ff412544febeba4c7516a9623be4c6c1dcaf41eec02becf586",
+  "n_uji": 6000,
+  "n_latih": 24000,
+  "seed": 42,
+  "metode": "train_test_split(test_size=0.2, stratify=default, random_state=42)",
+  "tanggal_kunci": "2026-12-01",
+  "tanggal_evaluasi_pertama": "2026-12-11",
+  "model_utama": "kNN",
+  "sha256_keputusan_saat_evaluasi": "fb4897d4e80e8818229d0b33355ad57c51eeca4b53a599c313354dbf372f9a7a"
+}

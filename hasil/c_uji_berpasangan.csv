@@ -1,0 +1,8 @@
+A,B,Selisih F1 (A - B),CI 95% selisih,F1 nyata beda?,Masih nyata (Bonferroni)?,McNemar b / c,p McNemar,p < 0.0071?
+Decision Tree,Aturan PAY_1 >= 1,0.0219,"[+0.007, +0.038]",ya,ya,271 / 211,0.0071,ya
+Naive Bayes,Aturan PAY_1 >= 1,-0.0068,"[-0.027, +0.014]",tidak,tidak,361 / 603,0.0,ya
+kNN,Aturan PAY_1 >= 1,0.0264,"[+0.011, +0.044]",ya,ya,309 / 299,0.7151,tidak
+Logistic Regression,Aturan PAY_1 >= 1,0.0182,"[+0.005, +0.032]",ya,ya,180 / 242,0.0029,ya
+kNN,Decision Tree,0.0045,"[-0.010, +0.019]",tidak,tidak,194 / 244,0.0191,tidak
+kNN,Naive Bayes,0.0332,"[+0.017, +0.051]",ya,ya,475 / 223,0.0,ya
+kNN,Logistic Regression,0.0082,"[-0.007, +0.024]",tidak,tidak,313 / 241,0.0025,ya

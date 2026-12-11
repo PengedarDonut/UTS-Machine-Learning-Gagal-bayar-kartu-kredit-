@@ -1,0 +1,5 @@
+Model,B (kami),A (kami),R² (kami),B (paper),A (paper),R² (paper),Brier (kami)
+Decision Tree,0.891,0.023,0.914,1.111,0.028,0.278,0.139
+Naive Bayes,0.423,0.118,0.853,0.502,0.09,0.899,0.19
+kNN,0.992,0.012,0.95,0.77,0.052,0.876,0.141
+Logistic Regression,1.026,-0.005,0.899,1.233,0.052,0.794,0.144
