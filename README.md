@@ -31,7 +31,7 @@ Perbandingan *Decision Tree*, Naive Bayes, dan k-Nearest Neighbor (dengan *Logis
 | B | *Pipeline*, *dummy* + aturan + 4 model, *tuning* CV, pemilihan ambang (`notebooks/02_model.ipynb` bagian 0–11) | Selesai |
 | C | Evaluasi sekali di data uji, CI *bootstrap*, uji berpasangan, analisis biaya (`notebooks/02_model.ipynb` bagian 12–17) | Selesai |
 | D | Analisis kesalahan, keadilan, SSM, perbandingan dengan paper (`notebooks/03_analisis.ipynb`) | Selesai |
-| E | Laporan PDF dan slide (kerangka di `laporan/`) | Kerangka selesai; teks pembahasan ditulis anggota |
+| E | Paper format jurnal Komputa (paper/) | Kerangka selesai; teks pembahasan ditulis anggota |
 
 ## Struktur repositori
 
