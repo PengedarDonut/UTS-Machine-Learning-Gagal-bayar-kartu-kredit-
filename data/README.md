@@ -5,7 +5,7 @@
 - **DOI:** 10.24432/C55S3H  
 - **Donor/pembuat:** I-Cheng Yeh (2016)  
 - **Lisensi:** CC BY 4.0 (boleh dipakai dan diadaptasi dengan mencantumkan sumber)  
-- **Tanggal unduh:** ISI (samakan dengan isian 4 December 2026 20∶32∶21   
+- **Tanggal unduh:** 2026-12-04
 **Cara mendapatkan data**  
 Otomatis: jalankan notebook apa pun; src/utils_data.py mengunduh zip dari  
    
