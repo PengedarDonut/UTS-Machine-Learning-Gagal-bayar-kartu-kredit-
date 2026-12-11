@@ -82,4 +82,7 @@ Data besar **tidak** di-*commit*. Saat notebook dijalankan, `src/utils_data.py` 
 
 ## Pembagian kerja
 
-> ISI: nama anggota dan bagian yang dikerjakan (wajib sesuai aturan dosen; riwayat *commit* harus mencerminkannya).
+| Nama | NIM | Bagian yang dikerjakan |
+|---|---|---|
+| Muhammad Dimas Putra Sudrajat | 251552010031 | Menjalankan dan mengunggah proyek ke GitHub (notebook 01–03 dibuat dengan bantuan AI, lihat AI-USAGE.md); menulis ulang seluruh Temuan Notebook 01, 02, dan 03; mengisi tanggal unduh, AI-USAGE.md, dan pembagian kerja; laporan bab 3–4 dan abstrak |
+| Muhammad Fajrul Falah | 251552010016 | Memverifikasi bahwa semua notebook dapat dijalankan ulang di komputer lain (cek_semua.sh); laporan bab 1, 2, 5, 6 dan abstrak; memeriksa referensi. |
