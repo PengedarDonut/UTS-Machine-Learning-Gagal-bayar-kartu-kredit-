@@ -11,7 +11,7 @@
 ## Judul
 **Perbandingan Decision Tree, Naive Bayes, dan k-Nearest Neighbor untuk Prediksi Gagal Bayar Kartu Kredit dengan Protokol Evaluasi Tanpa Kebocoran Data**
 
-Nama anggota / NIM: **[ISI]**
+Nama anggota / NIM: **Muhammad Dimas Putra Sudrajat (251552010031) dan Muhammad Fajrul Falah (251552010016)**
 
 ## Abstrak (150–200 kata) — [TULIS SENDIRI, paling akhir]
 Bahan: masalah (prediksi gagal bayar, kelas tidak seimbang 22%); data (UCI, 30.000 nasabah, 23 *feature*) [2]; metode (DT, NB, kNN, LR; *pipeline*; *stratified* 5-fold CV; ambang F1); hasil utama (kNN F1 0,524 di data uji; setara DT/LR; unggul tipis +0,026 atas aturan `PAY_1 ≥ 1`, nyata secara statistik); temuan tambahan (kNN probabilitas paling tepat; replikasi SSM [1]); keterbatasan (33% gagal bayar tanpa tanda).

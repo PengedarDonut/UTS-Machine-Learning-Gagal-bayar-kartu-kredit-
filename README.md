@@ -58,8 +58,8 @@ notebooks/03_analisis.ipynb  Fase D: analisis lanjutan
 src/utils_data.py            Utilitas pemuatan data, hash, dan pembagian data
 src/utils_model.py           Pipeline praproses, kandidat model, grid, dan aturan PAY_1
 hasil/                       Grafik dan tabel hasil notebook
-laporan/                     Kerangka laporan, slide, dan laporan PDF final
-paper/                       Naskah format jurnal Komputa
+laporan/                     Kerangka laporan dalam Markdown
+paper/                       Naskah format jurnal Komputa (DOCX)
 ```
 
 ## Menjalankan proyek
