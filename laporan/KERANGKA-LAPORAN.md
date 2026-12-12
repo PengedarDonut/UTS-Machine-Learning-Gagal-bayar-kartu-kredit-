@@ -120,7 +120,7 @@ Poin:
 | kNN − LR | +0,008 [−0,007, +0,024] | Tidak (seri) |
 
 ### 4.4 Biaya — `hasil/c_biaya.csv`, `hasil/c_03_biaya.png`
-Pada *r* = 1 aturan `PAY_1 ≥ 2` paling murah. Mulai *r* = 3 model ML lebih murah: 5% (*r* = 3), 13% (*r* = 5), 39% (*r* = 10).
+Pada *r* = 1 aturan `PAY_1 ≥ 2` paling murah. Mulai *r* = 2, kNN dan *Logistic Regression* lebih murah daripada aturan `PAY_1 ≥ 1`. Pada *r* = 3, 5, dan 10, model termurah menghemat sekitar 5%, 13%, dan 39% dibanding aturan tersebut.
 
 ### 4.5 Analisis kesalahan, keadilan, SSM — `hasil/d_*.png`, `hasil/d_*.csv`
 - 441 dari 1.327 gagal bayar (33,2%) lolos dari semua model; 100% di antaranya tidak telat bayar di bulan terakhir.
