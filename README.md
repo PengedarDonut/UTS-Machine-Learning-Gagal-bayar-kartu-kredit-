@@ -28,7 +28,7 @@ Evaluasi dilakukan satu kali pada data uji yang terdiri dari 6.000 nasabah. CI a
 ### Temuan singkat
 
 - kNN, *Decision Tree*, dan *Logistic Regression* memiliki performa yang setara. Ketiganya mengungguli aturan `PAY_1 ≥ 1` secara statistik, tetapi selisih F1-nya tipis (+0,018 hingga +0,026; *paired bootstrap* dengan koreksi Bonferroni).
-- Dibanding aturan tersebut, biaya model lebih rendah ketika biaya *false negative* setidaknya tiga kali biaya *false positive* (penghematan 5–39%).
+- Dibanding aturan tersebut, biaya model lebih rendah ketika biaya *false negative* setidaknya dua kali biaya *false positive*. Pada rasio 2×, kNN dan *Logistic Regression* sudah lebih murah daripada aturan `PAY_1 ≥ 1`; pada rasio 3–10×, model termurah menghemat sekitar 5–39% dibanding aturan tersebut.
 - Dalam replikasi *Sorting Smoothing Method* (SSM) dari paper, kNN menghasilkan probabilitas paling akurat (B = 0,992; R² = 0,950). Naive Bayes menghasilkan probabilitas yang buruk, sejalan dengan temuan paper.
 - **Keterbatasan:** 33% nasabah yang gagal bayar tidak menunjukkan tanda keterlambatan pembayaran. Karena itu, kasus-kasus tersebut tidak tertangkap oleh model mana pun.
 
@@ -102,3 +102,5 @@ Data berukuran besar tidak disimpan di repositori. Saat notebook dijalankan, `sr
 |---|---|---|
 | Muhammad Dimas Putra Sudrajat | 251552010031 | Menjalankan dan mengunggah proyek ke GitHub; menulis ulang temuan Notebook 01–03; mengisi tanggal unduh, `AI-USAGE.md`, dan pembagian kerja; menyusun laporan bab 3–4 dan abstrak. Notebook dibuat dengan bantuan AI (lihat `AI-USAGE.md`). |
 | Muhammad Fajrul Falah | 251552010016 | Memverifikasi notebook dapat dijalankan ulang di komputer lain (`cek_semua.sh`); menyusun laporan bab 1, 2, 5, 6, dan abstrak; memeriksa referensi. |
+
+
